@@ -1,0 +1,63 @@
+{
+  "name": "@local/dsh-rtl-bidi",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Automatic right-to-left (RTL) rendering for Arabic, Hebrew, Persian, Urdu and other RTL languages in the DeepSeek Harness chat.",
+  "license": "MIT",
+  "type": "module",
+  "keywords": [
+    "deepseek-harness",
+    "deepseek",
+    "dsh",
+    "dsh-plugin",
+    "rtl",
+    "right-to-left",
+    "arabic",
+    "hebrew",
+    "persian",
+    "farsi",
+    "urdu",
+    "pashto",
+    "sindhi",
+    "kurdish",
+    "uyghur",
+    "dhivehi",
+    "syriac",
+    "yiddish",
+    "nko",
+    "adlam",
+    "bidi",
+    "bidirectional",
+    "i18n",
+    "markdown",
+    "chat"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "README.md",
+    "icon.svg"
+  ],
+  "scripts": {
+    "check": "node --check index.js && node --check client.js",
+    "test": "node test/bidi-core.test.cjs",
+    "fixture": "node test/make-fixture.cjs"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Arabic and RTL text",
+    "description": "Automatic right-to-left rendering for Arabic, Hebrew, Persian, Urdu and other RTL languages in chat messages. Paragraphs, headings, lists, quotes, table cells and user messages are right-aligned, while English text, code blocks and the interface stay left-to-right; Markdown tables keep their column order. Works on streaming replies with no configuration. Enable or disable it under Settings > Plugins."
+  }
+}
